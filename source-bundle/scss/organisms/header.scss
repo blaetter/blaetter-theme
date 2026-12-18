@@ -89,7 +89,8 @@ $headerTransitionTimespan:      0.4s;
                     top:            0;
                     height:         100px;
                     max-height:     100px;
-                    z-index:        1001;
+                    // Above the opened search (#page-search, 1002), the logo reaches below the header.
+                    z-index:        1003;
                 }
             }
         }
